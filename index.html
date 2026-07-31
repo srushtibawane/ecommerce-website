@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="src/css/style.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ecommerce-website</title>
+  </head>
+  <body>
+      <a class="skip-link" href="#main">Skip to main content</a>
+      <header role="banner">
+        <nav class="navbar" role="navigation" aria-label="Main navigation">
+          <a class="logo" href="/" aria-label="Home">
+            Shop<span style="color: rgb(243, 104, 53);">Easy</span>
+          </a>
+          <ul class="nav-links">
+            <li><a href="#">Men</a></li>
+            <li><a href="#">Women</a></li>
+            <li><a href="#">kids</a></li>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Beauty</a></li>
+            <li><a href="#">Genz</a></li>
+          </ul>
+          <div class="nav-search">
+            <label for="nav-search-input" class="sr-only">Search products</label>
+            <input id="nav-search-input" type="search" placeholder="search.." aria-label="Search products" />
+          </div>
+          <div class="nav-icons">
+            <button aria-label="Wishlist">❤️</button>
+            <button aria-label="Cart">🛒</button>
+            <button aria-label="User Account">👤</button>
+          </div>
+        </nav>
+      </header>
+   
+      <section class="hero-carousel" aria-label="Featured fashion collection">
+          <div class="carousel-track">
+            <article class="carousel-slide active">
+              <div class="slide-content">
+                <span class="slide-tag">New season</span>
+                <h2>Fresh fashion for every moment</h2>
+                <p>Explore standout clothing, accessories, and daily essentials in one place.</p>
+                <a href="#" class="slide-btn">Shop collection</a>
+              </div>
+            </article>
+
+            <article class="carousel-slide">
+              <div class="slide-content">
+                <span class="slide-tag">Accessories</span>
+                <h2>Elevate your outfit with statement pieces</h2>
+                <p>From bold bags to sleek jewelry, finish your look with premium details.</p>
+                <a href="#" class="slide-btn">Browse accessories</a>
+              </div>
+            </article>
+
+            <article class="carousel-slide">
+              <div class="slide-content">
+                <span class="slide-tag">Style essentials</span>
+                <h2>Clothes and comfort for everyday wear</h2>
+                <p>Discover effortless layers, casual favorites, and modern essentials for all ages.</p>
+                <a href="#" class="slide-btn">Explore styles</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="carousel-controls">
+            <button class="carousel-btn prev" type="button" aria-label="Previous slide">&#10094;</button>
+            <div class="carousel-dots" role="tablist" aria-label="Carousel navigation">
+              <button class="dot active" type="button" aria-label="Go to slide 1"></button>
+              <button class="dot" type="button" aria-label="Go to slide 2"></button>
+              <button class="dot" type="button" aria-label="Go to slide 3"></button>
+            </div>
+            <button class="carousel-btn next" type="button" aria-label="Next slide">&#10095;</button>
+          </div>
+      </section>
+
+      <section class="hot-deals" aria-labelledby="hot-deals-title">
+        <div class="hot-deals-header">
+          <h2 id="hot-deals-title">Biggest deals on top drips</h2>
+        </div>
+
+        <div class="hot-deals-grid">
+          <article class="deal-card">
+            <div class="deal-image" style="background-image: url('/images/hot_deals.jpg');">
+              <span class="deal-discount">Up to 60% off</span>
+            </div>
+            <div class="deal-details">
+              <p class="deal-title">Analog Watches</p>
+              <p class="deal-subtitle">Classic wrist style with premium finish.</p>
+              <span class="deal-price">Under ₹399</span>
+            </div>
+          </article>
+
+          <article class="deal-card">
+            <div class="deal-image" style="background-image: url('/images/hot_deals1.avif');">
+              <span class="deal-discount">Best seller</span>
+            </div>
+            <div class="deal-details">
+              <p class="deal-title">Baggy Jeans</p>
+              <p class="deal-subtitle">Comfort-fit denim for everyday wear.</p>
+              <span class="deal-price">Under ₹799</span>
+            </div>
+          </article>
+
+          <article class="deal-card">
+            <div class="deal-image" style="background-image: url('https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=800&q=80');">
+              <span class="deal-discount">Limited stock</span>
+            </div>
+            <div class="deal-details">
+              <p class="deal-title">Block Heels</p>
+              <p class="deal-subtitle">Bold footwear with a polished edge.</p>
+              <span class="deal-price">Under ₹699</span>
+            </div>
+          </article>
+
+          <article class="deal-card">
+            <div class="deal-image" style="background-image: url('https://images.unsplash.com/photo-1521335629791-ce4aec67dd47?auto=format&fit=crop&w=800&q=80');">
+              <span class="deal-discount">Hot pick</span>
+            </div>
+            <div class="deal-details">
+              <p class="deal-title">Cargo Pants</p>
+              <p class="deal-subtitle">Utility cargo style with a modern fit.</p>
+              <span class="deal-price">Under ₹799</span>
+            </div>
+          </article>
+
+          <article class="deal-card">
+            <div class="deal-image" style="background-image: url('https://images.unsplash.com/photo-1540496905036-3ffba7c8d3aa?auto=format&fit=crop&w=800&q=80');">
+              <span class="deal-discount">New arrival</span>
+            </div>
+            <div class="deal-details">
+              <p class="deal-title">Crop Sweatshirts</p>
+              <p class="deal-subtitle">Cozy layers that feel premium and fresh.</p>
+              <span class="deal-price">Under ₹799</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="brands-showcase" aria-label="Featured brands and categories">
+        <div class="brands-grid">
+          <a href="#" class="brand-badge">
+            <div class="brand-icon">👨‍👩‍👧‍👦</div>
+            <p>For GenZ</p>
+          </a>
+          <a href="#" class="brand-badge">
+            <div class="brand-icon">💳</div>
+            <p>Premium</p>
+          </a>
+          <a href="#" class="brand-badge">
+            <div class="brand-icon">⭐</div>
+            <p>Trending</p>
+          </a>
+          <a href="#" class="brand-badge">
+            <div class="brand-icon">🎁</div>
+            <p>Gift Cards</p>
+          </a>
+          <a href="#" class="brand-badge">
+            <div class="brand-icon">📸</div>
+            <p>Creator Pick</p>
+          </a>
+          <a href="#" class="brand-badge">
+            <div class="brand-icon">✨</div>
+            <p>New In</p>
+          </a>
+          <a href="#" class="brand-badge">
+            <div class="brand-icon">⚡</div>
+            <p>Lightning</p>
+          </a>
+          <a href="#" class="brand-badge">
+            <div class="brand-icon">❤️</div>
+            <p>Best Sellers</p>
+          </a>
+        </div>
+      </section>
+
+      <section class="featured-section" aria-labelledby="featured-title">
+        <div class="featured-header">
+          <h2 id="featured-title">Featured picks</h2>
+          <a href="#" class="featured-link">View all</a>
+        </div>
+
+        <div class="featured-grid">
+          <article class="featured-card featured-card-1">
+            <div class="featured-card-content">
+              <p class="featured-pill">Brand spotlight</p>
+              <h3>Elevated essentials</h3>
+              <p>Clean tailoring and timeless pieces made to move with you.</p>
+              <a href="#" class="featured-btn">Discover brand</a>
+            </div>
+          </article>
+
+          <article class="featured-card featured-card-2">
+            <div class="featured-card-content">
+              <p class="featured-pill">Editor’s pick</p>
+              <h3>Modern street style</h3>
+              <p>Bold layers, relaxed fits, and polished details in one drop.</p>
+              <a href="#" class="featured-btn">Shop collection</a>
+            </div>
+          </article>
+
+          <article class="featured-card featured-card-3">
+            <div class="featured-card-content">
+              <p class="featured-pill">New arrival</p>
+              <h3>Signature accessories</h3>
+              <p>Finish every outfit with statement pieces that feel premium.</p>
+              <a href="#" class="featured-btn">Explore more</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="products-showcase" aria-labelledby="products-title">
+        <div class="products-header">
+          <h2 id="products-title">Best sellers</h2>
+          <a href="#" class="products-link">See all</a>
+        </div>
+
+        <div class="products-grid">
+          <article class="product-card">
+            <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=500&q=80');">
+              <span class="product-badge">New Arrival</span>
+            </div>
+            <div class="product-details">
+              <p class="product-brand">Ruturaj</p>
+              <h3 class="product-name">Baby Boys Casual Shirt Shorts</h3>
+              <div class="product-pricing">
+                <span class="product-original">₹1,299</span>
+                <span class="product-price">₹263</span>
+              </div>
+              <p class="product-offer">₹185 with UPI offer + more</p>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1585929959426-efb37cf3b52e?auto=format&fit=crop&w=500&q=80');">
+            </div>
+            <div class="product-details">
+              <p class="product-brand">SIDHAVEENA</p>
+              <h3 class="product-name">Organic Natural METHI 800g</h3>
+              <div class="product-pricing">
+                <span class="product-original">₹550</span>
+                <span class="product-price">₹398</span>
+              </div>
+              <p class="product-offer">₹348 with UPI offer</p>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1611939428351-b3c4a5ca2e12?auto=format&fit=crop&w=500&q=80');">
+            </div>
+            <div class="product-details">
+              <p class="product-brand">Bittu Fashion</p>
+              <h3 class="product-name">Georgette Stitched Anarkali Dress</h3>
+              <div class="product-pricing">
+                <span class="product-original">₹1,999</span>
+                <span class="product-price">₹463</span>
+              </div>
+              <p class="product-offer">₹413 with UPI offer</p>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=500&q=80');">
+              <span class="product-badge ad-badge">AD</span>
+            </div>
+            <div class="product-details">
+              <p class="product-brand">BUMZEE</p>
+              <h3 class="product-name">Boys Party(Festive) Shirt Pant Set</h3>
+              <div class="product-pricing">
+                <span class="product-original">₹1,999</span>
+                <span class="product-price">₹921</span>
+              </div>
+              <p class="product-offer">₹821 with UPI offer + more</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="suggestions" aria-labelledby="suggestions-title">
+        <div class="suggestions-header">
+          <h2 id="suggestions-title">Suggestions for you</h2>
+        </div>
+
+        <div class="suggestions-grid">
+          <article class="suggestion-card">
+            <div class="suggestion-thumb" style="background-image: url('https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=800&q=80');"></div>
+            <div class="suggestion-copy">
+              <p class="suggestion-category">Fashion</p>
+              <h3>Daily Dresses</h3>
+              <p>Fresh prints and easy fits for every look.</p>
+            </div>
+          </article>
+          <article class="suggestion-card">
+            <div class="suggestion-thumb" style="background-image: url('https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=800&q=80');"></div>
+            <div class="suggestion-copy">
+              <p class="suggestion-category">Bags</p>
+              <h3>Style Bags</h3>
+              <p>Trending bags that upgrade every outfit.</p>
+            </div>
+          </article>
+          <article class="suggestion-card">
+            <div class="suggestion-thumb" style="background-image: url('https://images.unsplash.com/photo-1520975911706-4fddd2d8c96e?auto=format&fit=crop&w=800&q=80');"></div>
+            <div class="suggestion-copy">
+              <p class="suggestion-category">Shoes</p>
+              <h3>Sport Shoes</h3>
+              <p>Comfort-first sneakers for every day.</p>
+            </div>
+          </article>
+          <article class="suggestion-card">
+            <div class="suggestion-thumb" style="background-image: url('https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80');"></div>
+            <div class="suggestion-copy">
+              <p class="suggestion-category">Accessories</p>
+              <h3>Daily Accessories</h3>
+              <p>Minimal pieces to complete every outfit.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <footer class="footer" role="contentinfo">
+        <div class="footer-container">
+          <div class="footer-section">
+            <h4>About Us</h4>
+            <ul>
+              <li><a href="#">Our Story</a></li>
+              <li><a href="#">Careers</a></li>
+              <li><a href="#">Blog</a></li>
+              <li><a href="#">Press</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-section">
+            <h4>Customer Support</h4>
+            <ul>
+              <li><a href="#">Contact Us</a></li>
+              <li><a href="#">Shipping Info</a></li>
+              <li><a href="#">Returns & Exchanges</a></li>
+              <li><a href="#">FAQs</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-section">
+            <h4>Company</h4>
+            <ul>
+              <li><a href="#">Terms of Service</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Accessibility</a></li>
+              <li><a href="#">Sitemap</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-section">
+            <h4>Connect</h4>
+            <div class="social-links">
+              <a href="#" aria-label="Facebook">f</a>
+              <a href="#" aria-label="Instagram">📷</a>
+              <a href="#" aria-label="Twitter">𝕏</a>
+              <a href="#" aria-label="LinkedIn">in</a>
+            </div>
+            <p class="newsletter-label">Newsletter</p>
+            <form class="newsletter-form">
+              <input type="email" placeholder="Your email" required>
+              <button type="submit">Subscribe</button>
+            </form>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <div class="footer-info">
+            <p>&copy; 2024 ShopEasy. All rights reserved.</p>
+          </div>
+          <div class="payment-methods">
+            <span>We accept:</span>
+            <span class="payment-icons">💳 UPI 📱 Net Banking</span>
+          </div>
+        </div>
+      </footer>
+
+      <script>
+        const slides = Array.from(document.querySelectorAll('.carousel-slide'));
+        const dots = Array.from(document.querySelectorAll('.dot'));
+        const prevBtn = document.querySelector('.carousel-btn.prev');
+        const nextBtn = document.querySelector('.carousel-btn.next');
+        let activeIndex = 0;
+
+        function showSlide(index) {
+          activeIndex = (index + slides.length) % slides.length;
+          slides.forEach((slide, slideIndex) => {
+            slide.classList.toggle('active', slideIndex === activeIndex);
+          });
+          dots.forEach((dot, dotIndex) => {
+            dot.classList.toggle('active', dotIndex === activeIndex);
+          });
+        }
+
+        prevBtn?.addEventListener('click', () => showSlide(activeIndex - 1));
+        nextBtn?.addEventListener('click', () => showSlide(activeIndex + 1));
+
+        dots.forEach((dot, index) => {
+          dot.addEventListener('click', () => showSlide(index));
+        });
+
+        setInterval(() => showSlide(activeIndex + 1), 5000);
+      </script>
+  </body>
+</html>
